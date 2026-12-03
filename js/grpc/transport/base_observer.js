@@ -100,10 +100,14 @@ class Observer {
     this.complete_ = false;
   }
 
+
   /**
    * @override
+   * @param {!Object<string,string>} headers Headers
+   * @param {!Status} status Current grpcStatus code
+   * @param {boolean=} opt_isTrailing Flag set if these are Trailers
    */
-  onProgress(headers, isTrailing) {
+  onProgress(headers, status, opt_isTrailing) {
     this.headers = headers;
   }
 
@@ -135,6 +139,7 @@ class Observer {
 
   /**
    * @override
+   * @param {!Rejection} err A struct with the status code, message, and headers that detail the error.
    */
   onError(err) {
     if (err.status != GrpcStatus.INTERNAL) {

@@ -25,6 +25,7 @@ class StreamingCallObserver extends UnaryCallObserver {
 
   /**
    * @override
+   * @param {T} value The protobuf value
    */
   onNext(value) {
     // console.info("stream callback", value);

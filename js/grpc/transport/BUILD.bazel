@@ -29,6 +29,8 @@ closure_js_library(
     ],
     suppress = [
         "reportUnknownTypes",
+        "JSC_MISSING_RETURN_JSDOC",
+        "JSC_MISSING_PARAMETER_JSDOC",
     ],
     deps = [
         "//js/grpc",
@@ -68,6 +70,10 @@ closure_js_library(
         "fetch.js",
         "fetch/observer.js",
     ],
+    suppress = [
+        "JSC_MISSING_RETURN_JSDOC",
+        "JSC_MISSING_PARAMETER_JSDOC",
+    ],
     deps = [
         ":base_observer",
         "//js/grpc",
@@ -86,6 +92,10 @@ closure_js_library(
     srcs = [
         "websocket.js",
         "websocket/observer.js",
+    ],
+    suppress = [
+        "JSC_MISSING_RETURN_JSDOC",
+        "JSC_MISSING_PARAMETER_JSDOC",
     ],
     deps = [
         ":base_observer",

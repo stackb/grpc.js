@@ -21,6 +21,7 @@ const Observer = function () { };
  * @param {!Object<string,string>} headers Headers
  * @param {!Status} status Current grpcStatus code
  * @param {boolean=} opt_isTrailing Flag set if these are Trailers
+ * @return {void}
  */
 Observer.prototype.onProgress = function (headers, status, opt_isTrailing) { };
 

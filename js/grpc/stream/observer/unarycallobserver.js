@@ -114,6 +114,7 @@ class UnaryCallObserver extends EventTarget {
 
   /**
    * @override
+   * @param {T} value The protobuf value
    */
   onNext(value) {
     // console.log("onNext", this);
@@ -126,6 +127,7 @@ class UnaryCallObserver extends EventTarget {
 
   /**
    * @override
+   * @param {!Rejection} err A struct with the status code, message, and headers that detail the error.
    */
   onError(err) {
     // console.log("observer.onError", err);
